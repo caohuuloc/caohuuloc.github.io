@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Learn Morse is a field-guide style app for learning Morse code through listening lessons, interactive practice, and a visual reference handbook.">
+  <title>Learn Morse</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --canvas: #f4e7c8;
+      --ink: #28201a;
+      --forest: #1b3a2e;
+      --brass: #7b5720;
+      --panel: #fffaf0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 20px;
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif;
+    }
+    main {
+      width: min(100%, 680px);
+      padding: clamp(32px, 8vw, 64px);
+      text-align: center;
+      background: var(--panel);
+      border: 2px solid rgb(40 32 26 / 22%);
+      border-radius: 28px;
+      box-shadow: 0 16px 40px rgb(27 58 46 / 14%);
+    }
+    .eyebrow {
+      margin: 0 0 12px;
+      color: var(--brass);
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+    h1 {
+      margin: 0;
+      color: var(--forest);
+      font-size: clamp(2.5rem, 9vw, 4.75rem);
+      line-height: .95;
+      letter-spacing: -.06em;
+    }
+    .tagline {
+      max-width: 510px;
+      margin: 28px auto 0;
+      font-size: clamp(1.15rem, 3vw, 1.45rem);
+      line-height: 1.55;
+    }
+    ul {
+      display: grid;
+      gap: 12px;
+      margin: 32px 0;
+      padding: 0;
+      list-style: none;
+      font-weight: 700;
+    }
+    li::before { content: "✓"; margin-right: .6em; color: var(--brass); }
+    a.button {
+      display: inline-block;
+      padding: 14px 22px;
+      border-radius: 12px;
+      background: var(--forest);
+      color: white;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    a.button:hover, a.button:focus-visible { background: #10291f; }
+    footer { margin-top: 34px; font-size: .9rem; opacity: .78; }
+    footer a { color: inherit; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">A field handbook for Morse</p>
+    <h1>Learn Morse</h1>
+    <p class="tagline">Build your Morse skills one signal at a time with guided listening practice, an interactive Morse Tower, and a bilingual field handbook.</p>
+    <ul>
+      <li>36 progressive listening lessons</li>
+      <li>Study, recall, and challenge practice</li>
+      <li>English and Vietnamese handbook and references</li>
+    </ul>
+    <a class="button" href="https://caohuuloc.github.io/support/">Get support</a>
+    <footer>© 2026 Learn Morse · <a href="privacy.html">Privacy Policy</a></footer>
+  </main>
+</body>
+</html>

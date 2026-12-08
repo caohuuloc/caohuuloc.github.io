@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Mấy giờ rồi is a simple clock with Vietnamese solar and lunar date information.">
+  <title>Mấy giờ rồi</title>
+  <style>
+    :root { color-scheme: light; --canvas: #f2efff; --ink: #2c2558; --accent: #6952c5; --panel: #fff; }
+    * { box-sizing: border-box; } body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 32px 20px; background: var(--canvas); color: var(--ink); font-family: Avenir Next, Avenir, Helvetica Neue, Arial, sans-serif; }
+    main { width: min(100%, 680px); padding: clamp(32px, 8vw, 64px); text-align: center; background: var(--panel); border: 2px solid rgb(44 37 88 / 18%); border-radius: 28px; box-shadow: 0 16px 40px rgb(44 37 88 / 12%); } .eyebrow { margin: 0 0 12px; color: var(--accent); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; } h1 { margin: 0; font-size: clamp(2.5rem, 9vw, 4.75rem); line-height: .95; letter-spacing: -.06em; } .tagline { max-width: 510px; margin: 28px auto 0; font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.55; } ul { display: grid; gap: 12px; margin: 32px 0; padding: 0; list-style: none; font-weight: 700; } li::before { content: "✓"; margin-right: .6em; color: var(--accent); } a { display: inline-block; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: white; font-weight: 800; text-decoration: none; } a:hover, a:focus-visible { background: #513ea1; } footer { margin-top: 34px; font-size: .9rem; opacity: .75; } footer a { display: inline; padding: 0; border-radius: 0; background: transparent; color: inherit; text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">Clock &amp; calendar</p>
+    <h1>Mấy giờ rồi</h1>
+    <p class="tagline">A clear clock with Vietnamese solar and lunar date information for your day.</p>
+    <ul><li>Easy-to-read current time</li><li>Solar and Vietnamese lunar dates</li></ul>
+    <a href="https://caohuuloc.github.io/support/">Get support</a>
+    <footer>© 2026 Mấy giờ rồi · <a href="privacy.html">Privacy Policy</a></footer>
+  </main>
+</body>
+</html>

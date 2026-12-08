@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ứng dụng iOS của Cao Huu Loc — trang giới thiệu, chính sách quyền riêng tư và hỗ trợ.">
+  <title>Cao Huu Loc — Apps</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #10233f;
+      --muted: #52657e;
+      --surface: #ffffff;
+      --page: #f5f7fb;
+      --line: #dce4ee;
+      --accent: #0868c9;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--page);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    main {
+      width: min(100% - 32px, 760px);
+      margin: 0 auto;
+      padding: 56px 0 40px;
+    }
+
+    header { margin-bottom: 32px; }
+
+    h1, h2, h3 { line-height: 1.25; }
+    h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.8rem); }
+    h2 { margin: 0 0 16px; font-size: 1.35rem; }
+    h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    p { margin: 0 0 12px; }
+
+    .lead { color: var(--muted); font-size: 1.1rem; }
+
+    section {
+      margin: 20px 0;
+      padding: 24px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 8px 26px rgb(22 50 89 / 6%);
+    }
+
+    .apps { display: grid; gap: 14px; }
+
+    .app {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .links { display: flex; flex-wrap: wrap; gap: 14px; }
+
+    a { color: var(--accent); font-weight: 600; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
+    a:hover { color: #004f9f; }
+
+    .button {
+      display: inline-block;
+      padding: 9px 14px;
+      border: 1px solid #b9d5f2;
+      border-radius: 9px;
+      text-decoration: none;
+    }
+
+    footer { margin-top: 28px; color: var(--muted); font-size: .9rem; text-align: center; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Cao Huu Loc</h1>
+      <p class="lead">
+        Ứng dụng iOS, chính sách quyền riêng tư và trang hỗ trợ.<br>
+        <span lang="en">iOS apps, privacy policies, and support.</span>
+      </p>
+      <p><a class="button" href="support/">Hỗ trợ ứng dụng / App Support</a></p>
+    </header>
+
+    <section>
+      <h2>Ứng dụng / Apps</h2>
+      <div class="apps">
+        <article class="app">
+          <h3>Learn Morse</h3>
+          <p>Học mã Morse qua bài nghe, luyện tập tương tác và sổ tay tham khảo song ngữ Anh–Việt.
+            <span lang="en">Learn Morse through listening lessons, interactive practice, and an English–Vietnamese reference handbook.</span>
+          </p>
+          <div class="links">
+            <a href="LearnMorse/">App Page</a>
+            <a href="LearnMorse/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="app">
+          <h3>Lịch VN</h3>
+          <p>Lịch Việt Nam và thông tin ngày âm.</p>
+          <div class="links">
+            <a href="LunarCalendar/">App Page</a>
+            <a href="LunarCalendar/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="app">
+          <h3>Mấy giờ rồi</h3>
+          <p>Đồng hồ dương lịch, âm lịch Việt Nam và giờ hoàng đạo.</p>
+          <div class="links">
+            <a href="WhatsTheTime/">App Page</a>
+            <a href="WhatsTheTime/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="app">
+          <h3>Wallet Note</h3>
+          <p>Ghi chú và theo dõi thông tin ví của bạn.</p>
+          <div class="links">
+            <a href="WalletNote/">App Page</a>
+            <a href="WalletNote/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="app">
+          <h3>Pushbox World</h3>
+          <p>
+            Pushbox World là trò chơi giải đố đẩy thùng với hai hành trình, mỗi hành trình có 40 màn: Original và Dragon Orbs.
+            <span lang="en">A crate-pushing puzzle game with two 40-level journeys: Original and Dragon Orbs.</span>
+          </p>
+          <div class="links">
+            <a href="PushboxWorld/">App Page</a>
+            <a href="PushboxWorld/privacy.html">Privacy Policy</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> Cao Huu Loc · <a href="support/">Support</a>
+    </footer>
+  </main>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

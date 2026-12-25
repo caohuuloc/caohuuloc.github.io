@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="LunarCalendar brings the Vietnamese lunar calendar and everyday date information to your iPhone.">
+  <meta name="description" content="Lịch VN brings the Vietnamese lunar calendar and everyday date information to your iPhone.">
   <title>Lịch VN</title>
   <style>
     :root { color-scheme: light; --canvas: #eef4ff; --ink: #17345b; --accent: #c65b34; --panel: #fffdf8; }
@@ -15,14 +15,21 @@
     .tagline { max-width: 510px; margin: 28px auto 0; font-size: clamp(1.15rem, 3vw, 1.45rem); line-height: 1.55; }
     ul { display: grid; gap: 12px; margin: 32px 0; padding: 0; list-style: none; font-weight: 700; }
     li::before { content: "✓"; margin-right: .6em; color: var(--accent); }
-    a { display: inline-block; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: white; font-weight: 800; text-decoration: none; }
-    a:hover, a:focus-visible { background: #a94425; }
+    .back { margin: 0 0 16px; font-size: .92rem; }
+    .back a { color: inherit; opacity: .75; text-decoration: none; font-weight: 700; }
+    .back a:hover { opacity: 1; text-decoration: underline; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+    a.button { display: inline-block; padding: 14px 22px; border-radius: 12px; background: var(--accent); color: white; font-weight: 800; text-decoration: none; }
+    a.button:hover, a.button:focus-visible { background: #a94425; }
+    a.button.secondary { background: transparent; color: var(--accent); border: 2px solid var(--accent); padding: 12px 20px; }
+    a.button.secondary:hover, a.button.secondary:focus-visible { background: rgb(198 91 52 / 8%); }
     footer { margin-top: 34px; font-size: .9rem; opacity: .75; }
-    footer a { display: inline; padding: 0; border-radius: 0; background: transparent; color: inherit; text-decoration: underline; }
+    footer a { color: inherit; text-decoration: underline; }
   </style>
 </head>
 <body>
   <main>
+    <p class="back"><a href="../">← All Apps</a></p>
     <p class="eyebrow">Vietnamese calendar</p>
     <h1>Lịch VN</h1>
     <p class="tagline">Keep the Vietnamese lunar and solar calendars close at hand, with the date details you need every day.</p>
@@ -30,7 +37,10 @@
       <li>Vietnamese lunar calendar dates</li>
       <li>Clear daily date information</li>
     </ul>
-    <a href="../support/">Get support</a>
+    <div class="actions">
+      <a class="button" href="https://apps.apple.com/vn/app/id6590609843" target="_blank" rel="noopener noreferrer">Download on App Store</a>
+      <a class="button secondary" href="../support/">Get support</a>
+    </div>
     <footer>© 2026 Lịch VN · <a href="privacy.html">Privacy Policy</a></footer>
   </main>
 </body>

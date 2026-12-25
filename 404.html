@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Page not found on Easytin.">
+  <title>404 — Page Not Found | Easytin</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #10233f;
+      --muted: #52657e;
+      --surface: #ffffff;
+      --page: #f5f7fb;
+      --line: #dce4ee;
+      --accent: #0868c9;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 32px 16px;
+      color: var(--ink);
+      background: var(--page);
+      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    main {
+      width: min(100%, 560px);
+      padding: 36px 28px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      box-shadow: 0 8px 26px rgb(22 50 89 / 6%);
+    }
+
+    .code {
+      margin: 0 0 8px;
+      color: var(--accent);
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      font-size: .95rem;
+    }
+
+    h1 { margin: 0 0 12px; font-size: clamp(1.75rem, 5vw, 2.25rem); line-height: 1.2; }
+    p { margin: 0 0 20px; color: var(--muted); }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    a {
+      display: inline-block;
+      padding: 9px 16px;
+      color: var(--accent);
+      border: 1px solid #b9d5f2;
+      border-radius: 9px;
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    a:hover, a:focus-visible { color: #004f9f; border-color: var(--accent); }
+    a.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    a.primary:hover, a.primary:focus-visible { background: #004f9f; border-color: #004f9f; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">404</p>
+    <h1>Page not found / Không tìm thấy trang</h1>
+    <p>The page you are looking for does not exist or may have moved.<br><span lang="vi">Trang bạn đang tìm không tồn tại hoặc đã được di chuyển.</span></p>
+    <div class="links">
+      <a class="primary" href="/">Easytin</a>
+      <a href="/support/">App Support</a>
+    </div>
+  </main>
+</body>
+</html>

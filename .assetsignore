@@ -1,0 +1,13 @@
+.git
+.gitignore
+.assetsignore
+.wrangler
+.DS_Store
+**/.DS_Store
+node_modules
+wrangler.jsonc
+README.md
+_headers
+_redirects
+*-report.txt
+reports/

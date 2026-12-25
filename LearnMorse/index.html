@@ -63,6 +63,10 @@
       font-weight: 700;
     }
     li::before { content: "✓"; margin-right: .6em; color: var(--brass); }
+    .back { margin: 0 0 16px; font-size: .92rem; }
+    .back a { color: inherit; opacity: .75; text-decoration: none; font-weight: 700; }
+    .back a:hover { opacity: 1; text-decoration: underline; }
+    .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
     a.button {
       display: inline-block;
       padding: 14px 22px;
@@ -73,12 +77,20 @@
       text-decoration: none;
     }
     a.button:hover, a.button:focus-visible { background: #10291f; }
+    a.button.secondary {
+      background: transparent;
+      color: var(--forest);
+      border: 2px solid var(--forest);
+      padding: 12px 20px;
+    }
+    a.button.secondary:hover, a.button.secondary:focus-visible { background: rgb(27 58 46 / 8%); }
     footer { margin-top: 34px; font-size: .9rem; opacity: .78; }
     footer a { color: inherit; text-decoration: underline; }
   </style>
 </head>
 <body>
   <main>
+    <p class="back"><a href="../">← All Apps</a></p>
     <p class="eyebrow">A field handbook for Morse</p>
     <h1>Learn Morse</h1>
     <p class="tagline">Build your Morse skills one signal at a time with guided listening practice, an interactive Morse Tower, and a bilingual field handbook.</p>
@@ -87,7 +99,10 @@
       <li>Study, recall, and challenge practice</li>
       <li>English and Vietnamese handbook and references</li>
     </ul>
-    <a class="button" href="../support/">Get support</a>
+    <div class="actions">
+      <a class="button" href="https://apps.apple.com/app/id6823909697" target="_blank" rel="noopener noreferrer">Download on App Store</a>
+      <a class="button secondary" href="../support/">Get support</a>
+    </div>
     <footer>© 2026 Learn Morse · <a href="privacy.html">Privacy Policy</a></footer>
   </main>
 </body>

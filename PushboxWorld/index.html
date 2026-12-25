@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Pushbox World is a crate-pushing puzzle game with two 40-level journeys: Original and Dragon Orbs.">
+  <meta name="description" content="Pushbox World is a crate-pushing puzzle game with 4 journeys and 230 handcrafted crate-pushing levels.">
   <title>Pushbox World</title>
   <style>
     :root {
@@ -74,7 +74,18 @@
       color: var(--accent);
     }
 
-    a {
+    .back { margin: 0 0 16px; font-size: .92rem; }
+    .back a { color: inherit; opacity: .75; text-decoration: none; font-weight: 700; }
+    .back a:hover { opacity: 1; text-decoration: underline; }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    a.button {
       display: inline-block;
       padding: 14px 22px;
       border-radius: 12px;
@@ -84,7 +95,16 @@
       text-decoration: none;
     }
 
-    a:hover, a:focus-visible { background: #d7473e; }
+    a.button:hover, a.button:focus-visible { background: #d7473e; }
+
+    a.button.secondary {
+      background: transparent;
+      color: var(--accent);
+      border: 2px solid var(--accent);
+      padding: 12px 20px;
+    }
+
+    a.button.secondary:hover, a.button.secondary:focus-visible { background: rgb(239 90 80 / 8%); }
 
     footer {
       margin-top: 34px;
@@ -93,10 +113,6 @@
     }
 
     footer a {
-      display: inline;
-      padding: 0;
-      border-radius: 0;
-      background: transparent;
       color: inherit;
       text-decoration: underline;
     }
@@ -104,15 +120,22 @@
 </head>
 <body>
   <main>
-    <p class="eyebrow">Two journeys · 80 puzzles</p>
+    <p class="back"><a href="../">← All Apps</a></p>
+    <p class="eyebrow">4 journeys · 230 handcrafted crate-pushing levels</p>
     <h1>Pushbox World</h1>
-    <p class="tagline">Push every crate onto its goal across two 40-level journeys: Original and Dragon Orbs. Choose a board theme, track your progress, and rethink a move with Undo.</p>
+    <p class="tagline">Push every crate onto its goal across 4 journeys and 230 handcrafted crate-pushing levels. Choose a board theme, track your progress, and rethink a move with Undo.</p>
     <ul>
-      <li>Explore 40 Original and 40 Dragon Orbs puzzles</li>
+      <li>4 journeys · 230 handcrafted crate-pushing levels</li>
       <li>Switch visual themes and track completed levels</li>
+      <li>Import custom journeys and XSB puzzle packs</li>
+      <li>Optional one-time Pushbox World Pro purchase to remove ads</li>
       <li>Share a puzzle on Facebook and earn +3 Undos</li>
     </ul>
-    <a href="../support/">Get support</a>
+    <div class="actions">
+      <a class="button" href="https://pushbox.easytin.com/" target="_blank" rel="noopener noreferrer">Play in Browser ↗</a>
+      <a class="button" href="https://apps.apple.com/app/apple-store/id6806604463?pt=1941602&amp;ct=web_companion&amp;mt=8" target="_blank" rel="noopener noreferrer">Download on App Store</a>
+      <a class="button secondary" href="../support/">Get support</a>
+    </div>
     <footer>© 2026 Pushbox World · <a href="privacy.html">Privacy Policy</a></footer>
   </main>
 </body>

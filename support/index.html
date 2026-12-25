@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Trang hỗ trợ ứng dụng của Cao Huu Loc.">
-  <title>Hỗ trợ ứng dụng | App Support</title>
+  <meta name="description" content="Trang hỗ trợ ứng dụng của Easytin (Cao Huu Loc).">
+  <title>Hỗ trợ ứng dụng | App Support — Easytin</title>
   <style>
     :root {
       color-scheme: light;
@@ -61,6 +61,12 @@
     a { color: var(--accent); font-weight: 600; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
     a:hover { color: #004f9f; }
 
+    .back { margin: 0 0 14px; font-size: .95rem; }
+    .back a { color: var(--muted); text-decoration: none; font-weight: 600; }
+    .back a:hover { color: var(--accent); }
+
+    .links { display: flex; flex-wrap: wrap; gap: 14px; }
+
     .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
 
     .contact-links a {
@@ -77,10 +83,11 @@
 <body>
   <main>
     <header>
+      <p class="back"><a href="../">← All Apps</a></p>
       <h1>Hỗ trợ ứng dụng<br><span lang="en">App Support</span></h1>
       <p class="lead">
-        Trang hỗ trợ các ứng dụng được phát triển bởi Cao Huu Loc.<br>
-        <span lang="en">Support for apps developed by Cao Huu Loc.</span>
+        Trang hỗ trợ các ứng dụng của Easytin (phát triển bởi Cao Huu Loc).<br>
+        <span lang="en">Support for Easytin apps developed by Cao Huu Loc.</span>
       </p>
     </header>
 
@@ -104,40 +111,55 @@
           <p>Học mã Morse qua bài nghe, luyện tập tương tác và sổ tay tham khảo song ngữ Anh–Việt.
             <span lang="en">Learn Morse through listening lessons, interactive practice, and an English–Vietnamese reference handbook.</span>
           </p>
-          <p><a href="https://apps.apple.com/app/id6823909697">Xem trên App Store / View on the App Store</a></p>
+          <div class="links">
+            <a href="https://apps.apple.com/app/id6823909697" target="_blank" rel="noopener noreferrer">Xem trên App Store / View on the App Store</a>
+            <a href="../LearnMorse/privacy.html">Privacy Policy</a>
+          </div>
         </article>
 
         <article class="app">
           <h3>Lịch VN</h3>
           <p>Lịch Việt Nam và thông tin ngày âm.</p>
-          <p><a href="https://apps.apple.com/vn/app/id6590609843">Xem trên App Store / View on the App Store</a></p>
+          <div class="links">
+            <a href="https://apps.apple.com/vn/app/id6590609843" target="_blank" rel="noopener noreferrer">Xem trên App Store / View on the App Store</a>
+            <a href="../LunarCalendar/privacy.html">Privacy Policy</a>
+          </div>
         </article>
 
         <article class="app">
           <h3>Mấy giờ rồi</h3>
           <p>Đồng hồ dương lịch, âm lịch Việt Nam và giờ hoàng đạo.</p>
-          <p><a href="https://apps.apple.com/vn/app/id6804994441">Xem trên App Store / View on the App Store</a></p>
+          <div class="links">
+            <a href="https://apps.apple.com/vn/app/id6804994441" target="_blank" rel="noopener noreferrer">Xem trên App Store / View on the App Store</a>
+            <a href="../WhatsTheTime/privacy.html">Privacy Policy</a>
+          </div>
         </article>
 
         <article class="app">
           <h3>Wallet Note</h3>
           <p>Ghi chú và theo dõi thông tin ví của bạn.</p>
-          <p><a href="https://apps.apple.com/vn/app/id6803331704">Xem trên App Store / View on the App Store</a></p>
+          <div class="links">
+            <a href="https://apps.apple.com/vn/app/id6803331704" target="_blank" rel="noopener noreferrer">Xem trên App Store / View on the App Store</a>
+            <a href="../WalletNote/privacy.html">Privacy Policy</a>
+          </div>
         </article>
 
         <article class="app">
           <h3>Pushbox World</h3>
           <p>
-            Pushbox World là trò chơi giải đố đẩy thùng với hai hành trình, mỗi hành trình có 40 màn: Original và Dragon Orbs.
-            <span lang="en">A crate-pushing puzzle game with two 40-level journeys: Original and Dragon Orbs.</span>
+            Trò chơi giải đố đẩy thùng với 4 hành trình · 230 màn chơi đẩy thùng.
+            <span lang="en">A crate-pushing puzzle game with 4 journeys · 230 handcrafted crate-pushing levels.</span>
           </p>
-          <p><a href="https://apps.apple.com/vn/app/id6806604463">Xem trên App Store / View on the App Store</a></p>
+          <div class="links">
+            <a href="https://apps.apple.com/vn/app/id6806604463" target="_blank" rel="noopener noreferrer">Xem trên App Store / View on the App Store</a>
+            <a href="../PushboxWorld/privacy.html">Privacy Policy</a>
+          </div>
         </article>
       </div>
     </section>
 
     <footer>
-      © <span id="year"></span> Cao Huu Loc
+      © <span id="year"></span> Easytin · Cao Huu Loc
     </footer>
   </main>
   <script>document.getElementById('year').textContent = new Date().getFullYear();</script>

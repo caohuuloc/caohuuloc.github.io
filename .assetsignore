@@ -11,3 +11,5 @@ _headers
 _redirects
 *-report.txt
 reports/
+agent-reports/
+AGENTS.md

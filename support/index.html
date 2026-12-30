@@ -3,107 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Trang hỗ trợ ứng dụng của Easytin (Cao Huu Loc).">
-  <title>Hỗ trợ ứng dụng | App Support — Easytin</title>
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #10233f;
-      --muted: #52657e;
-      --surface: #ffffff;
-      --page: #f5f7fb;
-      --line: #dce4ee;
-      --accent: #0868c9;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      color: var(--ink);
-      background: var(--page);
-      font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    }
-
-    main {
-      width: min(100% - 32px, 760px);
-      margin: 0 auto;
-      padding: 56px 0 40px;
-    }
-
-    header { margin-bottom: 32px; }
-
-    h1, h2, h3 { line-height: 1.25; }
-    h1 { margin: 0 0 12px; font-size: clamp(2rem, 6vw, 2.8rem); }
-    h2 { margin: 0 0 16px; font-size: 1.35rem; }
-    h3 { margin: 0 0 8px; font-size: 1.15rem; }
-    p { margin: 0 0 12px; }
-
-    .lead { color: var(--muted); font-size: 1.1rem; }
-
-    section {
-      margin: 20px 0;
-      padding: 24px;
-      background: var(--surface);
-      border: 1px solid var(--line);
-      border-radius: 18px;
-      box-shadow: 0 8px 26px rgb(22 50 89 / 6%);
-    }
-
-    .apps { display: grid; gap: 14px; }
-
-    .app {
-      padding: 18px;
-      border: 1px solid var(--line);
-      border-radius: 14px;
-    }
-
-    a { color: var(--accent); font-weight: 600; text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
-    a:hover { color: #004f9f; }
-
-    .back { margin: 0 0 14px; font-size: .95rem; }
-    .back a { color: var(--muted); text-decoration: none; font-weight: 600; }
-    .back a:hover { color: var(--accent); }
-
-    .links { display: flex; flex-wrap: wrap; gap: 14px; }
-
-    .contact-links { display: flex; flex-wrap: wrap; gap: 10px; }
-
-    .contact-links a {
-      display: inline-block;
-      padding: 9px 13px;
-      border: 1px solid #b9d5f2;
-      border-radius: 9px;
-      text-decoration: none;
-    }
-
-    footer { margin-top: 28px; color: var(--muted); font-size: .9rem; text-align: center; }
-  </style>
+  <meta name="description" content="Trang hỗ trợ ứng dụng của easytin (Cao Huu Loc).">
+  <meta name="theme-color" content="#103D3E" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0B2627" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../favicon.ico" sizes="32x32">
+  <link rel="icon" href="../favicon-32x32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" sizes="180x180">
+  <link rel="stylesheet" href="../assets/brand.css">
+  <title>Hỗ trợ ứng dụng | App Support — easytin</title>
 </head>
 <body>
   <main>
-    <header>
-      <p class="back"><a href="../">← All Apps</a></p>
+    <nav class="topbar" aria-label="Breadcrumb">
+      <a class="brand-lockup" href="../" aria-label="easytin home">
+        <picture>
+          <source srcset="../assets/brand/easytin-icon-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../assets/brand/easytin-icon-light.svg" alt="" width="34" height="34">
+        </picture>
+        <span>easytin</span>
+      </a>
+      <a class="back-link" href="../">← All Apps</a>
+    </nav>
+
+    <header class="site-header">
       <h1>Hỗ trợ ứng dụng<br><span lang="en">App Support</span></h1>
       <p class="lead">
-        Trang hỗ trợ các ứng dụng của Easytin (phát triển bởi Cao Huu Loc).<br>
-        <span lang="en">Support for Easytin apps developed by Cao Huu Loc.</span>
+        Trang hỗ trợ các ứng dụng của easytin (phát triển bởi Cao Huu Loc).<br>
+        <span lang="en">Support for easytin apps developed by Cao Huu Loc.</span>
       </p>
     </header>
 
-    <section>
+    <section class="card">
       <h2>Liên hệ hỗ trợ / Contact support</h2>
       <p>
         Nếu bạn gặp vấn đề, có góp ý, hoặc muốn đề xuất tính năng, vui lòng liên hệ qua email.
         <span lang="en">For app issues, feedback, or feature requests, please contact us by email.</span>
       </p>
       <div class="contact-links">
-        <a href="mailto:caohuuloc@yahoo.com">caohuuloc@yahoo.com</a>
-        <a href="mailto:caohuuloc@gmail.com">caohuuloc@gmail.com</a>
+        <a class="button" href="mailto:caohuuloc@yahoo.com">caohuuloc@yahoo.com</a>
+        <a class="button secondary" href="mailto:caohuuloc@gmail.com">caohuuloc@gmail.com</a>
       </div>
     </section>
 
-    <section>
+    <section class="card">
       <h2>Ứng dụng / Apps</h2>
       <div class="apps">
         <article class="app">
@@ -158,10 +101,16 @@
       </div>
     </section>
 
-    <footer>
-      © <span id="year"></span> Easytin · Cao Huu Loc
+    <footer class="site-footer">
+      <a class="brand-lockup brand-lockup--sm" href="../" aria-label="easytin home">
+        <picture>
+          <source srcset="../assets/brand/easytin-icon-dark.svg" media="(prefers-color-scheme: dark)">
+          <img src="../assets/brand/easytin-icon-light.svg" alt="" width="22" height="22">
+        </picture>
+        <span>easytin</span>
+      </a>
+      <span>· © 2026 Cao Huu Loc</span>
     </footer>
   </main>
-  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>

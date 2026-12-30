@@ -9,5 +9,6 @@
   },
   "routes": [
     { "pattern": "easytin.com", "custom_domain": true }
-  ]
+  ],
+  "previews": {}
 }
